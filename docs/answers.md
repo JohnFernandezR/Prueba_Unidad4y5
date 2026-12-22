@@ -29,16 +29,13 @@ CP-07:			481, MOTORCYCLE, true $5.760
 CP-08:			16, CAR, true         $1440
 
 
+tuve problemas, por lo que esta a medias (dio un error).
+
+![alt text](image.png)
+![alt text](image-1.png)
 
 
 ## Desafío 2: Caja blanca
-
-
-
-
-
-
-
 
 
 
